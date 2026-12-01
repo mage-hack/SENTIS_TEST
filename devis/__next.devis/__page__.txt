@@ -1,0 +1,36 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0umf92h1sb77c.js"
+4:"/_next/static/chunks/1qwhxp_k-n61q.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/_next/static/chunks/3is8mov5btjwd.js"
+c:I[22016,["$3","$4","$b"],""]
+d:I[29449,["$3","$4","$b"],"FormulaireDevis"]
+e:I[5014,["$3","$4","$b"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4"],"$17"]
+19:"$Sreact.suspense"
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"children":[["$","section",null,{"className":"relative overflow-hidden bg-gradient-to-br from-nuit via-nuit to-profond text-blanc [clip-path:polygon(0_0,100%_0,100%_calc(100%_-_32px),calc(100%_-_32px)_100%,0_100%)]","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 opacity-[0.07] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:48px_48px]"}],["$","div",null,{"aria-hidden":"true","className":"sx-scan"}],["$","div",null,{"className":"mx-auto w-full max-w-[1200px] px-5 sm:px-10 relative flex flex-col gap-4 pb-20 pt-10","children":[["$","nav",null,{"aria-label":"Fil d'Ariane","className":"text-xs text-metal","children":[["$","span","Accueil",{"children":[false,["$","$Lc",null,{"href":"/","className":"hover:text-blanc","children":"Accueil"}]]}],["$","span","Demander un devis",{"children":[" / ",["$","span",null,{"className":"text-blanc","children":"Demander un devis"}]]}]]}],["$","h1",null,{"className":"sx-entree text-4xl font-extrabold leading-tight sm:text-5xl","style":{"--d":"0s"},"children":"Demander un devis"}],["$","p",null,{"className":"sx-entree max-w-2xl text-lg leading-relaxed text-gris-fond","style":{"--d":"0.12s"},"children":"Décrivez votre besoin : nous revenons vers vous rapidement avec une proposition adaptée à vos risques."}]]}]]}],["$","div",null,{"className":"mx-auto w-full max-w-[1200px] px-5 sm:px-10 flex flex-col gap-10 py-10 sm:py-16 lg:flex-row lg:gap-12","children":[["$","div",null,{"className":"min-w-0 flex-1","children":["$","$Ld",null,{"produits":[{"slug":"lampe-torche-de-ronde","nom":"Lampe torche de ronde"},{"slug":"radio-portative","nom":"Radio portative"},{"slug":"extincteur-poudre-abc","nom":"Extincteur à poudre ABC"},{"slug":"detecteur-fumee-optique","nom":"Détecteur de fumée optique"},{"slug":"camera-ip-exterieure","nom":"Caméra IP extérieure"},{"slug":"controle-acces-badge","nom":"Contrôle d'accès par badge"}]}]}],["$","aside",null,{"className":"flex flex-col gap-6 lg:sticky lg:top-6 lg:w-80 lg:shrink-0 lg:self-start","children":[["$","div",null,{"className":"flex flex-col gap-5 bg-gris-fond p-7","children":[["$","h2",null,{"className":"text-lg font-extrabold","children":"Et ensuite ?"}],["$","ol",null,{"className":"flex flex-col gap-5","children":[["$","li","Nous analysons votre demande.",{"className":"flex gap-4","children":[["$","span",null,{"className":"text-2xl font-extrabold tabular-nums text-moyen","children":1}],["$","p",null,{"className":"text-sm leading-relaxed","children":"Nous analysons votre demande."}]]}],["$","li","Un conseiller vous contacte pour préciser le besoin.",{"className":"flex gap-4","children":[["$","span",null,{"className":"text-2xl font-extrabold tabular-nums text-moyen","children":2}],["$","p",null,{"className":"text-sm leading-relaxed","children":"Un conseiller vous contacte pour préciser le besoin."}]]}],["$","li","Vous recevez une proposition adaptée.",{"className":"flex gap-4","children":[["$","span",null,{"className":"text-2xl font-extrabold tabular-nums text-moyen","children":3}],["$","p",null,{"className":"text-sm leading-relaxed","children":"Vous recevez une proposition adaptée."}]]}]]}]]}],["$","div",null,{"className":"flex flex-col gap-3 bg-nuit p-7 text-blanc","children":[["$","h2",null,{"className":"text-lg font-extrabold","children":"Besoin d'une réponse rapide ?"}],["$","p",null,{"className":"text-sm leading-relaxed text-gris-fond","children":"Appelez-nous directement."}],["$","p",null,{"className":"flex items-center gap-2 text-base font-bold","children":[["$","$Le",null,{"icon":{"name":"phone","size":24,"node":[["path",{"d":"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384","key":"9njp5v"}]]},"className":"h-4 w-4 shrink-0","strokeWidth":2,"aria-hidden":"true"}],"$Lf"]}]]}]]}]]}]]}],["$L10","$L11","$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+1:[["children",{"s":"devis","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Demander un devis - SENTIS"}],["$","meta","1",{"name":"description","content":"Décrivez votre besoin en gardiennage, protection incendie ou technologies de sûreté : SENTIS revient vers vous avec une proposition adaptée."}],["$","link","2",{"rel":"canonical","href":"https://sentis.sentechsn.com/devis/"}],["$","meta","3",{"property":"og:title","content":"Demander un devis - SENTIS"}],["$","meta","4",{"property":"og:description","content":"Décrivez votre besoin en gardiennage, protection incendie ou technologies de sûreté : SENTIS revient vers vous avec une proposition adaptée."}],["$","meta","5",{"property":"og:url","content":"https://sentis.sentechsn.com/devis/"}],["$","meta","6",{"property":"og:site_name","content":"SENTIS"}],["$","meta","7",{"property":"og:locale","content":"fr_SN"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Demander un devis - SENTIS"}],["$","meta","11",{"name":"twitter:description","content":"Décrivez votre besoin en gardiennage, protection incendie ou technologies de sûreté : SENTIS revient vers vous avec une proposition adaptée."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"kNug1jfUeuIA6DUL9hyht"}
+1d:I[97367,["$3","$4"],"OutletBoundary"]
+:HL["/_next/static/chunks/31xvr6geyz2sb.css","style"]
+:HL["/_next/static/chunks/2jcfj48w_4qry.css","style"]
+f:["$","span",null,{"className":"","children":"[N° de téléphone]"}]
+10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/31xvr6geyz2sb.css","precedence":"next"}]
+11:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2jcfj48w_4qry.css","precedence":"next"}]
+12:["$","script","script-0",{"src":"/_next/static/chunks/3is8mov5btjwd.js","async":true}]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+1c:true
+9:300
+1e:null
+9:C
+1b:0
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

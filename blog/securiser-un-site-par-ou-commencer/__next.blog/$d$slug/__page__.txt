@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0umf92h1sb77c.js"
+4:"/_next/static/chunks/1qwhxp_k-n61q.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:I[22016,["$3","$4"],""]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4"],"$14"]
+:HL["/_next/static/chunks/2jcfj48w_4qry.css","style"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"children":[["$","section",null,{"className":"relative overflow-hidden bg-gradient-to-br from-nuit via-nuit to-profond text-blanc [clip-path:polygon(0_0,100%_0,100%_calc(100%_-_32px),calc(100%_-_32px)_100%,0_100%)]","children":[["$","div",null,{"aria-hidden":"true","className":"absolute inset-0 opacity-[0.07] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:48px_48px]"}],["$","div",null,{"aria-hidden":"true","className":"sx-scan"}],["$","div",null,{"className":"mx-auto w-full max-w-[1200px] px-5 sm:px-10 relative flex flex-col gap-4 pb-20 pt-10","children":[["$","nav",null,{"aria-label":"Fil d'Ariane","className":"text-xs text-metal","children":[["$","span","Accueil",{"children":[false,["$","$Ld",null,{"href":"/","className":"hover:text-blanc","children":"Accueil"}]]}],["$","span","Blog",{"children":[" / ",["$","$Ld",null,{"href":"/blog/","className":"hover:text-blanc","children":"Blog"}]]}],["$","span","Article",{"children":[" / ",["$","span",null,{"className":"text-blanc","children":"Article"}]]}]]}],["$","h1",null,{"className":"sx-entree text-4xl font-extrabold leading-tight sm:text-5xl","style":{"--d":"0s"},"children":"Sécuriser un site : par où commencer ?"}],"$undefined"]}]]}],["$","div",null,{"className":"mx-auto w-full max-w-[1200px] px-5 sm:px-10 py-16","children":["$","div",null,{"className":"mx-auto max-w-3xl","children":[["$","p",null,{"className":"mb-8 text-sm font-semibold text-acier","children":["20 octobre 2026"," · ","Conseils"]}],["$","div",null,{"className":"contenu-article","children":[["$","h2","h2-0",{"children":"Analyser les risques"}],"\n",["$","p","p-0",{"children":"[Contenu à rédiger par SENTIS.]"}],"\n",["$","h2","h2-1",{"children":"Choisir le bon dispositif"}],"\n",["$","p","p-1",{"children":"[Contenu à rédiger par SENTIS.]"}]]}],["$","div",null,{"className":"mt-14 flex flex-col items-start gap-4 bg-profond p-8 text-blanc","children":[["$","h2",null,{"className":"text-2xl font-extrabold","children":"Un projet de sécurité ?"}],["$","p",null,{"className":"text-gris-fond","children":"Décrivez votre besoin, nous revenons vers vous rapidement."}],["$","$Ld",null,{"href":"/devis/","className":"inline-flex min-h-12 items-center justify-center px-7 text-sm font-bold tracking-wide transition bg-rouge text-nuit hover:brightness-110 ","children":"Demander un devis"}]]}],false]}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jcfj48w_4qry.css","precedence":"next"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"securiser-un-site-par-ou-commencer","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sécuriser un site : par où commencer ? — SENTIS"}],["$","meta","1",{"name":"description","content":"[Résumé à rédiger.]"}],["$","link","2",{"rel":"canonical","href":"https://sentis.sentechsn.com/blog/securiser-un-site-par-ou-commencer/"}],["$","meta","3",{"property":"og:title","content":"Sécuriser un site : par où commencer ? — SENTIS"}],["$","meta","4",{"property":"og:description","content":"[Résumé à rédiger.]"}],["$","meta","5",{"property":"og:url","content":"https://sentis.sentechsn.com/blog/securiser-un-site-par-ou-commencer/"}],["$","meta","6",{"property":"og:site_name","content":"SENTIS"}],["$","meta","7",{"property":"og:locale","content":"fr_SN"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Sécuriser un site : par où commencer ? — SENTIS"}],["$","meta","11",{"name":"twitter:description","content":"[Résumé à rédiger.]"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"kNug1jfUeuIA6DUL9hyht"}
+10:null
+18:true
+9:300
+9:C
+17:0
+b:"$undefined"
+7:"$undefined"
+16:"$undefined"
+11:"$undefined"
